@@ -44,5 +44,4 @@ Não vou criar pastas para conteúdos que ainda não estudei. A integração com
 
 ## Ponto de partida
 
-**Status:** início dos estudos; ainda não registrei módulos ou exercícios concluídos.
-
+**Status:** início dos estudos.
