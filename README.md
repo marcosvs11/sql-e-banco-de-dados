@@ -59,3 +59,4 @@ Concluí o bloco inicial e a [oficina guiada Build a Database of Video Game Char
 Estudei tipos de dados, criação de tabelas, inserção e consulta de registros, chaves primárias simples e compostas, chaves estrangeiras, relacionamentos entre tabelas e consultas com `JOIN`. Também usei o `psql` para interagir com o PostgreSQL.
 
 Em revisão: montar relacionamentos e prever o resultado de consultas com `JOIN` em exercícios próprios.
+   
