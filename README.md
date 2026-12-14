@@ -2,6 +2,13 @@
 
 Repositório para acompanhar meus estudos de SQL e bancos de dados relacionais, da introdução aos fundamentos até a aplicação desses conhecimentos em projetos de backend.
 
+## Projetos em PostgreSQL
+
+| Trabalho | Prática |
+| --- | --- |
+| [Corpos celestes](sql-basico/projetos-de-certificacao/corpos-celestes/README.md) | Projeto de certificação da freeCodeCamp. Cinco tabelas, chaves estrangeiras e [quatro consultas](sql-basico/projetos-de-certificacao/corpos-celestes/queries.sql), incluindo a busca de planetas sem luas cadastradas. |
+| [Personagens de videogame](sql-basico/workshops/personagens-de-videogame/README.md) | Oficina guiada da freeCodeCamp. Relações um para um, um para muitos e muitos para muitos, com chave composta. |
+
 ## Objetivo
 
 Quero entender como os dados são organizados, relacionados e consultados em bancos relacionais. Ao longo do percurso, pretendo desenvolver autonomia para:
@@ -48,15 +55,13 @@ Não vou criar pastas para conteúdos que ainda não estudei. A integração com
 | --- | --- |
 | Introdução ao terminal Bash | Concluída |
 | Fundamentos de SQL e PostgreSQL | Concluída no curso |
+| Projeto de certificação — Corpos celestes | Concluído |
 | Scripting com Bash | Próxima etapa |
 | Integração entre SQL e Bash | Planejada |
 | Git na trilha da freeCodeCamp | Planejada |
 
 ### SQL e PostgreSQL
 
-Concluí o bloco inicial e a [oficina guiada Build a Database of Video Game Characters](sql-basico/workshops/personagens-de-videogame/README.md).
-
 Estudei tipos de dados, criação de tabelas, inserção e consulta de registros, chaves primárias simples e compostas, chaves estrangeiras, relacionamentos entre tabelas e consultas com `JOIN`. Também usei o `psql` para interagir com o PostgreSQL.
 
-Em revisão: montar relacionamentos e prever o resultado de consultas com `JOIN` em exercícios próprios.
-   
+Em revisão — prever quantas linhas um `JOIN` retorna quando há várias correspondências ou nenhuma e adaptar as consultas a outros bancos.
