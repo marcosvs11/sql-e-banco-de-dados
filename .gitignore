@@ -11,14 +11,14 @@
 ### Linux ###
 *~
 
-# arquivos temporários que podem ser criados se um processo ainda tiver uma alça aberta de um arquivo excluído
-.fuse_oculto*
+# Arquivos temporários do FUSE
+.fuse_hidden*
 
 # Preferências de diretório do KDE
 .directory
 
-# Linux pasta de lixo que pode aparecer em qualquer partição ou disco
-. Lixo-*
+# Lixeira em volumes Linux
+.Trash-*
 
 # .nfs arquivos são criados quando um arquivo aberto é removido, mas ainda está sendo acessado
 .nfs*
@@ -26,18 +26,19 @@
 ### VisualStudioCode ###
 .vscode/*
 !.vscode/settings.json
-!.vscode/tarefas.json
+!.vscode/tasks.json
 !.vscode/launch.json
 !.vscode/extensions.json
 !.vscode/*.code-snippets
 
 # História Local para Visual Studio Code
-.história/
+.history/
 
-# Construído Visual Studio Code Extensões
+# Pacotes de extensões do VS Code
 *.vsix
 
 ### VisualStudioCode Patch ###
 # Ignore toda a história local dos arquivos
-.história
+.history
 .ionide
+
