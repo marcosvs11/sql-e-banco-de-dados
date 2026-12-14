@@ -45,6 +45,16 @@ erDiagram
 | Em qual galáxia está cada lua cadastrada? | Acrescentei a galáxia e ordenei por galáxia, estrela, planeta e lua. O terminal retornou **20 linhas**, uma por lua. |
 | Quais planetas estão sem luas cadastradas? | Parti de `planet` com `LEFT JOIN` e filtrei por `m.planet_id IS NULL`. Encontrei **6 planetas**. |
 
+### Como uma lua chega à galáxia?
+
+Na terceira consulta, cada linha começa em uma lua. Este é um exemplo de resultado esperado a partir dos registros do [dump](universe.sql).
+
+| lua | planeta | estrela | galaxia |
+| --- | --- | --- | --- |
+| Moon | Earth | Sun | Milky Way |
+
+A lua Moon aponta para o planeta 3 (Earth). Esse planeta aponta para a estrela 1 (Sun), que pertence à galáxia 1 (Milky Way). Como cada passo procura uma única chave primária e todas as 20 luas têm o caminho completo neste conjunto, a consulta retorna 20 linhas. O `ORDER BY` só muda a ordem de exibição.
+
 ### Por que o último filtro funciona?
 
 Cada lua precisa ter um `planet_id`. Quando o planeta não tem lua cadastrada, o `LEFT JOIN` preserva o planeta e preenche as colunas de `moon` com `NULL`. Antes do filtro, espero 26 linhas neste banco — 20 correspondências e 6 planetas sem correspondência.
